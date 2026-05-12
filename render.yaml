@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: eportfolio-overall-jerel-final
+    env: node
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: MONGODB_URI
+        sync: false

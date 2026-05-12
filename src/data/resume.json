@@ -1,0 +1,52 @@
+{
+  "overview": "My resume section highlights my education, experience, skills, and extracurricular development in a more visual card-based layout.",
+  "keyStrengths": [
+    "Consistent academic effort",
+    "Strong communication and organization",
+    "Interest in web development and technology",
+    "Professional presentation of work"
+  ],
+  "entries": [
+    {
+      "category": "Education",
+      "icon": "\ud83c\udf93",
+      "summary": "Academic preparation in computer science and web programming.",
+      "details": [
+        "Computer Science degree program",
+        "Relevant coursework: Web Programming, Programming Fundamentals, Computer Systems"
+      ]
+    },
+    {
+      "category": "Work Experience",
+      "icon": "\ud83d\udcbc",
+      "summary": "Experience building communication, teamwork, and deadline management.",
+      "details": [
+        "Customer service and communication experience",
+        "Experience completing academic projects and meeting deadlines",
+        "Collaborative work in class assignments and team activities"
+      ]
+    },
+    {
+      "category": "Skills",
+      "icon": "\ud83d\udee0\ufe0f",
+      "summary": "Technical and professional skills that support my development as a future technology professional.",
+      "details": [
+        "HTML5",
+        "CSS3",
+        "Responsive web design",
+        "Problem-solving",
+        "Communication and teamwork"
+      ]
+    },
+    {
+      "category": "Extracurricular Activities",
+      "icon": "\ud83c\udf1f",
+      "summary": "Activities that support independent learning and career preparation.",
+      "details": [
+        "Participation in academic projects",
+        "Independent technical learning",
+        "Professional development and portfolio building"
+      ]
+    }
+  ]
+}

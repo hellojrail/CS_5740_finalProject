@@ -1,0 +1,47 @@
+{
+  "intro": "These projects reflect academic and professional development work that helped me strengthen my technical skills, organization, and ability to present information clearly.",
+  "projects": [
+    {
+      "id": 1,
+      "title": "Personal Portfolio Website",
+      "image": "/images/projects/project1.svg",
+      "alt": "Illustration representing a personal portfolio website project",
+      "description": "A multi-page website created with HTML and CSS to present my background, skills, projects, and contact details.",
+      "fullDescription": "This project focused on designing and developing a professional portfolio using semantic HTML5, consistent navigation, responsive page layouts, and clean visual styling. It helped me improve organization, page structure, and presentation of information across multiple pages.",
+      "tech": [
+        "HTML5",
+        "CSS3",
+        "Responsive Layout"
+      ],
+      "status": "Completed"
+    },
+    {
+      "id": 2,
+      "title": "Programming Assignment Collection",
+      "image": "/images/projects/project2.svg",
+      "alt": "Illustration representing an academic programming project",
+      "description": "A collection of coursework assignments that strengthened my logic, debugging, and structured problem-solving abilities.",
+      "fullDescription": "These assignments involved analyzing requirements, developing solutions step by step, testing results, and fixing issues through debugging. Working on these projects improved my confidence in approaching technical problems and communicating solutions in an organized way.",
+      "tech": [
+        "Problem Solving",
+        "Debugging",
+        "Algorithms"
+      ],
+      "status": "Ongoing Growth"
+    },
+    {
+      "id": 3,
+      "title": "Professional Development Portfolio",
+      "image": "/images/projects/project3.svg",
+      "alt": "Illustration representing professional development and resume work",
+      "description": "A project centered on presenting my experience, academic work, and goals in a clear professional format.",
+      "fullDescription": "This project involved organizing academic achievements, technical growth, extracurricular activities, and work-related experience into a professional presentation. It improved how I reflect on progress, communicate career goals, and share my work with instructors or future employers.",
+      "tech": [
+        "Presentation",
+        "Organization",
+        "Professional Branding"
+      ],
+      "status": "Current"
+    }
+  ]
+}

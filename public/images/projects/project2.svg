@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
+  <rect width="900" height="560" fill="#f5f9fd"/>
+  <rect x="90" y="70" width="720" height="420" rx="26" fill="#ffffff" stroke="#d5e3ef" stroke-width="4"/>
+  <rect x="145" y="120" width="220" height="36" rx="18" fill="#1c4d75"/>
+  <rect x="145" y="200" width="270" height="26" rx="13" fill="#ffcf56"/>
+  <rect x="145" y="248" width="220" height="26" rx="13" fill="#ffcf56"/>
+  <rect x="145" y="296" width="310" height="26" rx="13" fill="#ffcf56"/>
+  <rect x="500" y="170" width="180" height="180" rx="20" fill="#eaf4fb" stroke="#8cb6d6" stroke-width="4"/>
+  <text x="590" y="245" font-family="Segoe UI, Arial" font-size="64" text-anchor="middle" fill="#1c4d75">&lt;/&gt;</text>
+  <text x="450" y="455" font-family="Segoe UI, Arial" font-size="30" text-anchor="middle" fill="#1c4d75">Programming Assignments</text>
+</svg>

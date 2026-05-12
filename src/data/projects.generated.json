@@ -1,0 +1,35 @@
+[
+  {
+    "title": "Smart Parking System",
+    "category": "IoT Project",
+    "tools": [
+      "React",
+      "Node.js",
+      "MongoDB"
+    ],
+    "description": "A web-based IoT system that tracks available parking spaces in real time.",
+    "image": "/images/projects/project1.svg"
+  },
+  {
+    "title": "Interactive ePortfolio",
+    "category": "Web Development",
+    "tools": [
+      "React",
+      "JavaScript",
+      "CSS"
+    ],
+    "description": "A responsive portfolio site that highlights my background, technical skills, selected work, and a validated contact form in a card-based layout.",
+    "image": "/images/projects/project2.svg"
+  },
+  {
+    "title": "Academic Task Tracker",
+    "category": "Productivity App",
+    "tools": [
+      "React",
+      "Node.js",
+      "JSON"
+    ],
+    "description": "A lightweight application concept for organizing assignments, deadlines, and progress so coursework stays structured and easy to manage.",
+    "image": "/images/projects/project3.svg"
+  }
+]

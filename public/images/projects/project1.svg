@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
+  <rect width="900" height="560" fill="#eef6fc"/>
+  <rect x="60" y="60" width="780" height="440" rx="24" fill="#ffffff" stroke="#c9dceb" stroke-width="4"/>
+  <rect x="105" y="120" width="250" height="28" rx="14" fill="#1c4d75"/>
+  <rect x="105" y="175" width="690" height="20" rx="10" fill="#d9e8f4"/>
+  <rect x="105" y="215" width="650" height="20" rx="10" fill="#d9e8f4"/>
+  <rect x="105" y="255" width="540" height="20" rx="10" fill="#d9e8f4"/>
+  <rect x="105" y="320" width="180" height="110" rx="16" fill="#ffd166"/>
+  <rect x="315" y="320" width="180" height="110" rx="16" fill="#8ecae6"/>
+  <rect x="525" y="320" width="180" height="110" rx="16" fill="#ff9f68"/>
+  <text x="450" y="490" font-family="Segoe UI, Arial" font-size="30" text-anchor="middle" fill="#1c4d75">Portfolio Website Project</text>
+</svg>

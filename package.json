@@ -1,0 +1,37 @@
+{
+  "name": "eportfolio-overall-jerel-final",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "read-projects": "node scripts/readProjects.js",
+    "fetch-quote": "node scripts/fetchQuote.js",
+    "sync-data": "npm run read-projects && npm run fetch-quote",
+    "server": "node server.js",
+    "start": "node server.js",
+    "client": "vite",
+    "seed": "node seed/seedProjects.js",
+    "test-projects": "node scripts/readProjects.js",
+    "render-build": "npm install && npm run build"
+  },
+  "dependencies": {
+    "axios": "^1.8.4",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.19.2",
+    "express-validator": "^7.2.1",
+    "mongoose": "^8.9.5",
+    "multer": "^1.4.5-lts.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.19"
+  },
+  "description": "Final deployed MERN ePortfolio with React, Express, MongoDB, Mongoose, and Render deployment support",
+  "main": "server.js"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Jerel",
+  "title": "Jerel's ePortfolio",
+  "subtitle": "Card-based ePortfolio built with React, JSON, and CSS.",
+  "paragraphs": [
+    "Hello, my name is Jerel, and I am a computer science student who is interested in web development, programming, and learning how technology can be used to solve real problems. I created this ePortfolio to present my academic work, technical growth, and professional goals in a clear and organized way.",
+    "During my studies, I have worked on assignments involving HTML, CSS, programming logic, and computer science concepts. These experiences have helped me become more detail oriented, patient, and persistent when completing technical work. I also value communication, adaptability, and teamwork because strong professional growth depends on more than technical knowledge alone.",
+    "This ePortfolio includes information about my background, marketable skills, selected projects, resume, and contact information. It represents both what I have learned so far and the direction I hope to grow in as a future technology professional."
+  ],
+  "careerFocus": "I am currently focused on strengthening my front-end development, professional communication, and project presentation skills so I can continue growing as a well-rounded technology professional.",
+  "highlights": [
+    "Front-end development foundation",
+    "Strong written communication",
+    "Problem-solving mindset",
+    "Continuous professional growth"
+  ],
+  "links": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/jereloverall/"
+    }
+  ]
+}
