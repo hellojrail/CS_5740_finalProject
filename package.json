@@ -30,7 +30,7 @@
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.3.1",
-    "vite": "^5.4.19"
+    "vite": "^5.4.21"
   },
   "description": "Final deployed MERN ePortfolio with React, Express, MongoDB, Mongoose, and Render deployment support",
   "main": "server.js"
